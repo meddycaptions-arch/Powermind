@@ -1,0 +1,6 @@
+{
+  "name": "PawaLens",
+  "description": "Instant quiz reader and trivia solver from screenshots, camera snaps, shared screens, or pasted text.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
